@@ -1,0 +1,21 @@
+name: formal-prompt
+channels:
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch
+  - pytorch-cuda
+  - numpy
+  - openai
+  - transformers
+  - datasets
+  - scikit-learn
+  - faiss-gpu
+  - matplotlib
+  - pip:
+    - nltk
+    - detoxify
+    - art
+    - textwrap3
